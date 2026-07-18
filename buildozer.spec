@@ -1,0 +1,1 @@
+# Buildozer config
